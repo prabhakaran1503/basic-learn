@@ -1,0 +1,14 @@
+html{
+    font-size: 15px;
+}
+body{
+    background-color: rgb(172, 210, 234);
+    color: rgb(12, 14, 14);
+    
+}
+table, tr, th, td{
+    border: 2px solid rgb(193, 9, 9);
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+}
